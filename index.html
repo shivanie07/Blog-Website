@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Blog Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script&family=Playfair+Display&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+    <!--Header section-->
+    <header>
+        <section class="header-container">
+            <div class="logo">Moss & Murmurs</div>
+            <!--Navbar-->
+            <nav class="header-item" id="headeritem">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#posts">Posts</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </section>
+    </header>
+
+    <main>
+        <!--About Section-->
+        <section class="about fade-in" id="about">    
+            <h1>About Me</h1>  
+            <div class="about-content">
+                <div class="about-text">
+                    <p><em>From moss-covered moments to murmured meaning.</em><br>Moss and Murmurs is a quiet space 
+                        I return to — a journal of passing thoughts, subtle shifts, and the small things 
+                        that often go unnoticed.I write here not to explain everything, but to gather 
+                        moments — words that feel true, even if just for now.This blog is a reflection of the in-between: 
+                        the calm, the curious, the questions that linger. If you have found your way here, I hope something soft stays with you.</p>
+                </div>
+                <div class="about-image">
+                    <img src="assets/about.jpg" alt="Profile Picture">
+                </div>
+            </div>
+        </section>
+
+        <!--Search bar-->
+        <input type="text" id="search" placeholder="Search posts...">
+
+        <!--Posts Section-->
+        <section class="posts" id="posts">
+            <h2>Recent Posts</h2>
+            <article class="post fade-in">
+                <h3 class="post-title">The Silence Between Things</h3>
+                <img src="assets/post1.jpg" alt="Post Image">
+                <p class="post-date">Posted on: January 1, 2023</p>
+                <p class="post-content">There is a kind of presence that only shows up in silence.
+                    The moment after the sentence, before the next task, inside the breath you forgot you were holding.
+                    I have been collecting those spaces lately — letting them hold whatever I did not say, without asking for answers.</p>
+
+                <button class="like-btn">Like <span class="like-count">0</span></button>
+
+                <section class="comments">
+                    <h3>Leave a Comment</h3>
+                    <form class="comment-form" id="post1">
+                        <input type="text" placeholder="Your name" required>
+                        <textarea placeholder="Your comment" required></textarea>
+                        <button type="submit">Post Comment</button>
+                    </form>
+                    <!-- This is where submitted comments will appear -->
+                    <div class="comment-list">
+                        <!-- JS will populate this -->
+                    </div>
+                </section>
+            </article>
+            <article class="post fade-in">
+                <h3 class="post-title">Unfolding, Gently</h3>
+                <img src="assets/post2.jpg" alt="Post Image">
+                <p class="post-date">Posted on: February 1, 2023</p>
+                <p class="post-content">Not everything rushes to be known.
+                Some things open slowly — in their own time, in their own way.
+                I have stopped trying to pull at threads that are not ready. There is a peace in letting something bloom without hurry.</p>
+
+                <button class="like-btn">Like <span class="like-count">0</span></button>
+
+                <section class="comments">
+                    <h3>Leave a Comment</h3>
+                    <form class="comment-form" id="post2">
+                        <input type="text" placeholder="Your name" required>
+                        <textarea placeholder="Your comment" required></textarea>
+                        <button type="submit">Post Comment</button>
+                    </form>
+                    <!-- This is where submitted comments will appear -->
+                    <div class="comment-list">
+                        <!-- JS will populate this -->
+                    </div>
+                </section>
+            </article>
+
+            <article class="post fade-in">
+                <h3 class="post-title">Left Unwritten</h3>
+                <img src="assets/post3.jpg" alt="Post Image">
+                <p class="post-date">Posted on: February 1, 2023</p>
+                <p class="post-content">There are things I carry that do not quite make it to words.
+                    Not because they are too heavy — just because they feel quieter than language.
+                    Some truths live better between lines.</p>
+
+                <button class="like-btn">Like <span class="like-count">0</span></button>
+
+                <section class="comments">
+                    <h3>Leave a Comment</h3>
+                    <form class="comment-form" id="post3">
+                        <input type="text" placeholder="Your name" required>
+                        <textarea placeholder="Your comment" required></textarea>
+                        <button type="submit">Post Comment</button>
+                    </form>
+                    <!-- This is where submitted comments will appear -->
+                    <div class="comment-list">
+                        <!-- JS will populate this -->
+                    </div>
+                </section>
+            </article>
+
+            <article class="post fade-in">
+                <h3 class="post-title">When Nothing Happens</h3>
+                <img src="assets/post4.jpg" alt="Post Image">
+                <p class="post-date">Posted on: February 1, 2023</p>
+                <p class="post-content">Today felt like still water.
+                    A little quiet, a little soft around the edges.
+                    I did almost nothing — but even that felt like something.
+                    I am learning to let the uneventful feel full.</p>
+
+                <button class="like-btn">Like <span class="like-count">0</span></button>    
+
+                <section class="comments">
+                    <h3>Leave a Comment</h3>
+                    <form class="comment-form" id="post4">
+                        <input type="text" placeholder="Your name" required>
+                        <textarea placeholder="Your comment" required></textarea>
+                        <button type="submit">Post Comment</button>
+                    </form>
+                    <!-- This is where submitted comments will appear -->
+                    <div class="comment-list">
+                        <!-- JS will populate this -->
+                    </div>
+                </section>
+            </article>
+            <!-- Add more posts as needed -->
+        </section>
+
+        <!--Footer-->
+        <footer id="contact">
+            <div class="social-links">
+                <p>Connect with me:</p>
+                <a href="https://instagram.com/yourhandle" target="_blank" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://twitter.com/yourhandle" target="_blank" aria-label="Twitter">
+                    <i class="fab fa-twitter"></i>
+                </a>
+            </div>
+        </footer>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
