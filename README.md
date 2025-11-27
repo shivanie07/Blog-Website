@@ -24,7 +24,10 @@ This project demonstrates hands-on experience with frontend web development, res
 6. Scroll Animations: Smooth fade-in animations for posts.
 7. Responsive Design: Optimized layout for both desktop and mobile screens.
 
-## Setup Instructions
+## Setup & Execution
+live site link: https://shivanie07.github.io/Blog-Website/
+
+Local setup(Optional)
 1. Clone or download the repository:
    bash
    git clone https://github.com/shivanie07/Blog-Website
